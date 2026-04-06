@@ -1,0 +1,5 @@
+# Claude Code Memory System Requirements
+rank-bm25>=0.2.2
+sqlite-utils>=3.36
+requests>=2.31.0
+numpy>=1.24.0
